@@ -1,0 +1,6 @@
+com/example/appointment/events/AppointmentBookedEvent.class
+com/example/appointment/client/AvailabilityClient$AvailabilityResponse.class
+com/example/appointment/config/KafkaProducerConfig.class
+com/example/appointment/client/AvailabilityClient.class
+com/example/appointment/web/AppointmentController.class
+com/example/appointment/AppointmentServiceApplication.class

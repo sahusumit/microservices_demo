@@ -1,0 +1,5 @@
+#!/bin/sh
+MVNW_REPOURL=""
+WRAPPER_JAR="mvnw/maven-wrapper.jar"
+WRAPPER_MAIN_CLASS="org.apache.maven.wrapper.MavenWrapperMain"
+exec java -Dmaven.multiModuleProjectDirectory=$PWD -cp $WRAPPER_JAR $WRAPPER_MAIN_CLASS "$@"

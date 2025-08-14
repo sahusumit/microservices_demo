@@ -1,0 +1,1 @@
+java -Dmaven.multiModuleProjectDirectory=%CD% -cp mvnw\maven-wrapper.jar org.apache.maven.wrapper.MavenWrapperMain %*

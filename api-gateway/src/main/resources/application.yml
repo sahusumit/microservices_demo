@@ -1,0 +1,22 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      routes:
+        - id: appointment
+          uri: http://appointment-service:8081
+          predicates:
+            - Path=/appointments/**
+        - id: availability
+          uri: http://availability-service:8082
+          predicates:
+            - Path=/api/availability/**
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,gateway
